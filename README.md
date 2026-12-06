@@ -44,17 +44,6 @@
 
 </div>
 
-## 📊 GitHub Activity
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Wisher5031&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=ff294b&icon_color=ff294b&text_color=e6e6e6&ring_color=ff294b" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wisher5031&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=ff294b&text_color=e6e6e6" alt="Top languages" />
-</div>
-
-<div align="center">
-  <img width="90%" src="https://streak-stats.demolab.com?user=Wisher5031&hide_border=true&background=0D0D0D&ring=FF294B&fire=FF294B&currStreakLabel=FF294B&sideLabels=E6E6E6&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=999999" alt="GitHub streak" />
-</div>
-
 ## 🌌 Connect
 
 <div align="center">
